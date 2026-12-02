@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "_note": "课件逐页检测的全部阈值与关键词。每个数值/词只在这里出现一次，detect.py 与 decide.py 不得内置判据常量。",
+
+  "image": {
+    "black": {
+      "level": "drop",
+      "mean_max": 40,
+      "bright_value": 60,
+      "bright_ratio_max": 0.003,
+      "std_max": 6
+    },
+    "blue_edge": {
+      "level": "drop",
+      "strip_frac": 0.04,
+      "strip_min_px": 4,
+      "blue_min": 90,
+      "blue_minus_red_min": 40,
+      "blue_minus_green_min": 20,
+      "score_min": 0.55
+    },
+    "top_bar": {
+      "level": "keep",
+      "_note": "顶部深蓝色带在课件标题栏里极常见（回归里 130 个候选全是正常课件页），单独不作判定，只在同时命中桌面关键词时升级。",
+      "band_frac": 0.08,
+      "band_min_px": 2,
+      "blue_min": 70,
+      "blue_max": 160,
+      "blue_minus_red_min": 35,
+      "blue_minus_green_min": 15,
+      "score_min": 0.55,
+      "upgrade_with_signal": "desktop_text",
+      "level_with": "drop"
+    },
+    "qr": {
+      "level": "review",
+      "level_large": "review",
+      "_note": "正文页角上的课程群二维码很常见（回归里 3 个大二维码有 2 个在正文页），只有同时命中签到/名单文字才升级为 drop。",
+      "upgrade_with_signals": ["signin_text", "roster_text"],
+      "level_with": "drop",
+      "review_area": 0.004,
+      "drop_area": 0.012,
+      "upscale": 2,
+      "dense_box": 41,
+      "dense_density": 0.30,
+      "dense_min_frac": 0.003,
+      "tile_rows": 2,
+      "tile_cols": 2,
+      "tile_overlap": 0.8,
+      "tile_min_px": 60,
+      "aspect_min": 0.8,
+      "aspect_max": 1.25
+    },
+    "qr_density": {
+      "_note": "只负责提出候选方框；必须把候选区域解出二维码内容才算命中（回归里 45 个形状候选全是密集插图页）。",
+      "verify_upscale": 3,
+      "verify_margin": 0.08,
+      "box": 41,
+      "density": 0.30,
+      "min_side_px": 60,
+      "aspect_min": 0.85,
+      "aspect_max": 1.18,
+      "area_frac_min": 0.004,
+      "area_frac_max": 0.45,
+      "black_frac_min": 0.38,
+      "black_frac_max": 0.62,
+      "min_transitions": 20,
+      "binarize_below": 128
+    }
+  },
+
+  "text": {
+    "no_signal_text": {
+      "level": "drop",
+      "_note": "无歧义的整句，出现一次即可判定。",
+      "any": ["无视频信号", "正在关机"]
+    },
+    "desktop_text": {
+      "level": "drop",
+      "_note": "Office 功能区里就有「剪贴板」「快速访问」，回归里 8 个误删全是只命中一个功能区词；要求至少两个不同的桌面词。",
+      "min_distinct": 2,
+      "any": ["此电脑", "回收站", "文件资源管理器", "本地磁盘", "快速访问", "剪贴板", "Lenovo", "DELL"]
+    },
+    "desktop_hint_text": {
+      "level": "review",
+      "_note": "单个桌面词只作提示：回归里 3 个真实桌面页各只命中一个词（OCR 把图标名识别花了），而 8 个正常课件页只命中功能区的「剪贴板」。",
+      "any": ["此电脑", "回收站", "文件资源管理器", "本地磁盘", "快速访问", "Lenovo", "DELL"]
+    },
+    "signin_text": {
+      "level": "drop",
+      "all": ["签到"],
+      "any": ["二维码", "扫码"]
+    },
+    "login_text": {
+      "level": "drop",
+      "any": ["统一身份认证"],
+      "all_groups": [["工号", "密码"]]
+    },
+    "roster_text": {
+      "level": "drop",
+      "_note": "「雨课堂」是 PowerPoint 功能区标签页，「签到」会出现在受保护视图横幅里（回归里 12 个误删全是这种）；只认名单/头像/成员。",
+      "all": ["雨课堂"],
+      "any": ["名单", "头像", "成员"]
+    },
+    "chat_text": {
+      "level": "review",
+      "any": ["聊天", "发言", "弹幕", "消息记录"],
+      "upgrade_with_any": ["头像", "姓名", "成员", "学号", "名单"],
+      "level_with": "drop"
+    },
+    "meeting_text": {
+      "level": "review",
+      "any": ["腾讯会议", "会议成员", "参会成员", "成员列表"],
+      "upgrade_with_any": ["头像", "姓名", "成员", "学号", "名单"],
+      "level_with": "drop"
+    }
+  },
+
+  "student_id": {
+    "pattern": "(?<![0-9])(7[0-9]{7})(?![0-9])",
+    "name_pattern": "(?<![\\u4e00-\\u9fff])[\\u4e00-\\u9fff]{2,4}\\s*7[0-9]{7}",
+    "name_min_matches": 2,
+    "context": ["学号", "名单", "签到", "班级"],
+    "review_min_distinct": 1,
+    "drop_min_distinct": 3,
+    "level_drop": "drop",
+    "level_review": "review"
+  },
+
+  "policy": {
+    "levels": ["keep", "review", "drop"],
+    "similar_reason": "similar_to",
+    "unreadable_reason": "unreadable",
+    "max_reasons": 6
+  }
+}
