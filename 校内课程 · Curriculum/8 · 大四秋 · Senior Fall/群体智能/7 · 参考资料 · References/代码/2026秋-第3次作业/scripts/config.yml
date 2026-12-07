@@ -1,0 +1,150 @@
+# TrainEnv 与原仓库 bilalkabas/PPO-based-Autonomous-Navigation-for-Quadcopters 的 scripts/config.yml 保持 1:1 一致
+TrainEnv:
+  wall_thickness: 0.30
+  wall_local_x: 3.45
+  hole_radius: 0.72
+  drone_radius: 0.28
+  corridor_half_width: 2.50
+  corridor_half_height: 2.00
+  sections:
+  - target:
+    - 1.0
+    - -0.5
+    offset:
+    - 0.0
+    theme: 0
+
+  - target:
+    - -1.5
+    - 1.0
+    offset:
+    - 4.0
+    theme: 1
+
+  - target:
+    - 0.5
+    - -1.0
+    offset:
+    - 8.0
+    theme: 2
+
+  - target:
+    - -1.5
+    - -1.0
+    offset:
+    - 12.0
+    theme: 3
+
+  - target:
+    - 0.0
+    - 1.0
+    offset:
+    - 16.0
+    theme: 4
+
+  - target:
+    - 1.5
+    - 0.5
+    offset:
+    - 20.0
+    theme: 5
+
+  - target:
+    - 1.0
+    - -0.5
+    offset:
+    - 24.0
+    theme: 6
+
+  - target:
+    - -1.0
+    - -0.5
+    offset:
+    - 28.0
+    theme: 7
+
+  - target:
+    - 0.0
+    - 0.0
+    offset:
+    - 32.0
+    theme: 8
+
+# TestEnv 使用与训练集不同的墙洞位置和墙面配色，用于检验策略泛化能力（连续 10 堵墙，共 40 米）
+TestEnv:
+  wall_thickness: 0.30
+  wall_local_x: 3.45
+  hole_radius: 0.72
+  drone_radius: 0.28
+  corridor_half_width: 2.50
+  corridor_half_height: 2.00
+  sections:
+  - target:
+    - 0.8
+    - 0.6
+    offset:
+    - 0.0
+    theme: 9
+
+  - target:
+    - -0.9
+    - -0.4
+    offset:
+    - 4.0
+    theme: 10
+
+  - target:
+    - 1.1
+    - -0.7
+    offset:
+    - 8.0
+    theme: 11
+
+  - target:
+    - -0.6
+    - 0.8
+    offset:
+    - 12.0
+    theme: 12
+
+  - target:
+    - 0.7
+    - 0.2
+    offset:
+    - 16.0
+    theme: 9
+
+  - target:
+    - -1.1
+    - -0.6
+    offset:
+    - 20.0
+    theme: 10
+
+  - target:
+    - 0.2
+    - 0.9
+    offset:
+    - 24.0
+    theme: 11
+
+  - target:
+    - 1.2
+    - -0.3
+    offset:
+    - 28.0
+    theme: 12
+
+  - target:
+    - -0.8
+    - 0.5
+    offset:
+    - 32.0
+    theme: 9
+
+  - target:
+    - 0.0
+    - -0.2
+    offset:
+    - 36.0
+    theme: 10

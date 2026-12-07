@@ -1,0 +1,24 @@
+{
+  "eval_100ep": {
+    "n_episodes": 100,
+    "total_holes_in_corridor": 10,
+    "corridor_length_m": 40.0,
+    "flight_distance_mean_m": 32.7,
+    "flight_distance_std_m": 12.04,
+    "flight_distance_max_m": 40.4,
+    "holes_reached_mean": 7.84,
+    "holes_reached_median": 10.0,
+    "holes_reached_max": 10,
+    "full_clear_rate_pct": 67.0
+  },
+  "demo_video": {
+    "video_path": "/Users/minimax/Library/Mobile Documents/com~apple~CloudDocs/personal/college/校内课程 · Curriculum/4 · 大四 · Senior/1 · 秋 · Fall/群体智能/5 · 作业 · Homework/2026 · 秋/第3次作业/[群体智能]-[作业]-[第3次作业]-[2026秋]-[穿越过程视频].mp4",
+    "frames": 651,
+    "fps": 30,
+    "duration_sec": 21.7,
+    "decision_steps": 101,
+    "holes_passed": 10,
+    "flight_distance_m": 40.4,
+    "cleared_all": true
+  }
+}

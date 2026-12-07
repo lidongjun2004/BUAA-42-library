@@ -1,0 +1,28 @@
+{
+  "hyperparams": {
+    "algorithm": "PPO",
+    "policy": "CnnPolicy (NatureCNN)",
+    "learning_rate": "linear(0.0003 -> 6e-05)",
+    "n_steps": 256,
+    "batch_size": 64,
+    "n_epochs": 6,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "reward_normalization": "VecNormalize(norm_obs=False, norm_reward=True, clip_reward=10.0)",
+    "n_envs": 6,
+    "total_timesteps": 180000,
+    "seed": 42,
+    "device": "mps"
+  },
+  "elapsed_seconds": 283.48,
+  "total_episodes": 19166,
+  "final_150ep_mean_reward": 158.551,
+  "final_150ep_pass_rate_pct": 98.0,
+  "best_eval_mean_reward": 163.705,
+  "final_model_path": "outputs/ppo_navigation_policy.zip",
+  "best_model_path": "outputs/best_model/best_model.zip"
+}
