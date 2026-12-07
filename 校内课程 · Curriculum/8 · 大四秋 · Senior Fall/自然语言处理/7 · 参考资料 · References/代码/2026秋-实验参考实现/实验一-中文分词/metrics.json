@@ -1,0 +1,46 @@
+[
+  {
+    "method": "fmm",
+    "precision": 0.8428941673123681,
+    "recall": 0.9067661825010539,
+    "f1": 0.8736643388275261,
+    "sentence_accuracy": 0.2139917695473251,
+    "sentences": 1944,
+    "correct_words": 94641,
+    "predicted_words": 112281,
+    "gold_words": 104372
+  },
+  {
+    "method": "bmm",
+    "precision": 0.8447715473868868,
+    "recall": 0.9089315141992105,
+    "f1": 0.8756778710579634,
+    "sentence_accuracy": 0.21707818930041153,
+    "sentences": 1944,
+    "correct_words": 94867,
+    "predicted_words": 112299,
+    "gold_words": 104372
+  },
+  {
+    "method": "bimm",
+    "precision": 0.845504917331813,
+    "recall": 0.9093722454298088,
+    "f1": 0.8762763816311834,
+    "sentence_accuracy": 0.2175925925925926,
+    "sentences": 1944,
+    "correct_words": 94913,
+    "predicted_words": 112256,
+    "gold_words": 104372
+  },
+  {
+    "method": "shortest",
+    "precision": 0.8455288898391149,
+    "recall": 0.9093818265435174,
+    "f1": 0.8762937043568177,
+    "sentence_accuracy": 0.21707818930041153,
+    "sentences": 1944,
+    "correct_words": 94914,
+    "predicted_words": 112254,
+    "gold_words": 104372
+  }
+]

@@ -1,0 +1,4 @@
+# 请在下面写两句自己拟写的英文影评，每行一句。
+# 两句内容会与给定的两句一起写入predictions.csv。
+A heartfelt and finely acted drama that stays with you long after the credits roll .
+The plot drags endlessly and the flat dialogue makes it hard to care about any character .

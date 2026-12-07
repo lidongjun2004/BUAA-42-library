@@ -1,0 +1,5 @@
+﻿source,text,prediction
+given,This is a film well worth seeing .,1
+given,"On its own , it is not very interesting .",0
+mine,A heartfelt and finely acted drama that stays with you long after the credits roll .,1
+mine,The plot drags endlessly and the flat dialogue makes it hard to care about any character .,0

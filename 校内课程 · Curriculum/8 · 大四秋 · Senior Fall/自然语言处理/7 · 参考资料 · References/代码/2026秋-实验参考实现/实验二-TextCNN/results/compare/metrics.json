@@ -1,0 +1,33 @@
+{
+  "accuracy": 0.734375,
+  "precision": 0.7213695395513577,
+  "recall": 0.76375,
+  "f1": 0.7419550698239223,
+  "tp": 1222,
+  "fp": 472,
+  "fn": 378,
+  "tn": 1128,
+  "loss": 1.2873634964227676,
+  "seed": 42,
+  "train_size": 7462,
+  "valid_size": 3200,
+  "vocab_size": 17134,
+  "word_len": 51,
+  "split_sha256": "1f0be5bbb669b79d0f81da8baf857f5999e2454217adc26dde2a317315b43c64",
+  "run": "compare",
+  "kernels": [
+    2,
+    3,
+    4
+  ],
+  "embedding_dim": 40,
+  "channels_per_kernel": 96,
+  "dropout": 0.5,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 3e-05,
+  "epochs": 8,
+  "checkpoint": "last.ckpt",
+  "device": "CPU",
+  "mindspore_version": "2.11.0"
+}
