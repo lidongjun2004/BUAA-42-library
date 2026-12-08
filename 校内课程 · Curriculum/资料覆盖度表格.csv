@@ -2,7 +2,7 @@
 大一秋,程序设计基础,YES,YES,,YES,YES,YES,YES,YES,YES,YES,,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
 大一秋,工科数学分析1,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,,,YES,YES,,,,-,-,-,-,-,-
 大一秋,工科高等代数,YES,YES,,YES,YES,YES,YES,YES,YES,YES,YES,YES,,,,,YES,,,,-,-,-,-,-,-
-大一秋,理科数学分析1,-,YES,YES,YES,YES,YES,YES,YES,YES,,YES,,YES,YES,,,YES,,,,-,-,-,-,-,-
+大一秋,理科数学分析1,-,YES,YES,YES,YES,YES,YES,YES,YES,,YES,YES,YES,YES,,,YES,,,,-,-,-,-,-,-
 大一秋,理科高等代数1,YES,YES,YES,YES,YES,YES,YES,YES,,,,YES,,,,,,,,,-,-,-,-,-,-
 大一秋,解析几何,YES,YES,,,,,YES,YES,,,,,,,,,,,,,-,-,-,-,-,-
 大一春,人工智能导论,YES,YES,,,YES,YES,YES,,-,-,-,-,-,-,,,YES,,,,-,-,-,-,-,-
@@ -28,7 +28,7 @@
 大二秋,集合论与图论,YES,YES,,,,YES,YES,YES,,YES,,,,,,,,YES,YES,,-,-,-,-,-,-
 大二春,信号与系统,YES,YES,YES,,,YES,YES,,,YES,,,,,,YES,YES,YES,YES,,-,-,-,-,-,-
 大二春,信号与系统（强基班）,YES,YES,YES,,,YES,YES,,,YES,,,,,,YES,YES,YES,,,-,-,-,-,-,-
-大二春,微分方程,YES,YES,,,,,YES,,YES,YES,,YES,,,,,,YES,YES,,-,-,-,-,-,-
+大二春,微分方程,YES,YES,,,,,YES,,YES,YES,,YES,YES,,,,,YES,YES,,-,-,-,-,-,-
 大二春,微分方程（强基班）,YES,YES,,,,,YES,,YES,YES,,YES,,,,,,YES,,,-,-,-,-,-,-
 大二春,心理测量学,,,-,-,-,-,-,,-,-,-,-,-,,-,-,-,-,-,,-,-,-,-,-,-
 大二春,数字电子技术基础,YES,YES,,,,YES,YES,-,YES,,,,,-,,,,YES,,-,,,,YES,,-
@@ -75,7 +75,7 @@
 一般专业课·春,计算机专业英文学术论文写作,YES,-,,,,YES,YES,,-,-,-,-,-,-,,,,YES,,,-,-,-,-,-,-
 一般专业课·春,数字图像处理,YES,YES,,,YES,,YES,,,,,,,,,,,,YES,,-,-,-,-,-,-
 一般专业课·秋,计算机图形学基础,YES,YES,,,,,,,-,-,-,-,-,-,,,,YES,,,-,-,-,-,-,-
-通识课,中国近现代史纲要,YES,YES,,,,,,,,,,,,,,,YES,,,,-,-,-,-,-,-
+通识课,中国近现代史纲要,YES,YES,,,,YES,,,,,,,,,,,YES,,,,-,-,-,-,-,-
 通识课,习近平新时代中国特色社会主义思想概论,,YES,-,-,,,,,-,-,,,,,-,-,YES,,,,-,-,-,-,-,-
 通识课,互联网与万维网技术,,,,,,,,,,,,,,,,,,,,,-,-,-,-,-,-
 通识课,人体工程,-,-,,,,,,,-,-,-,-,-,-,,,,YES,,,-,-,-,-,-,-
