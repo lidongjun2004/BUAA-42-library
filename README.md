@@ -15,7 +15,7 @@
 
 ## 配套课程知识点总结
 
-- 除了本仓库的一手课程资料，也可以参考个人博客的 [课程知识点总结](https://www.lidongjun.com/academics/curriculum/)（所属学业栏目：[Academics](https://www.lidongjun.com/academics/)），里面整理了各门课程的知识点总结与考前速成，可配合本仓库的课件和往年题一起复习。
+- 除了本仓库的一手课程资料，也可以参考个人博客的 [Academics](https://www.lidongjun.com/academics/) 栏目，里面整理了各门课程的知识点总结与考前速成，可配合本仓库的课件和往年题一起复习。
 
 ## 仓库体量与使用方式
 
