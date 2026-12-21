@@ -13,7 +13,7 @@
 
 ### 🔹润色后版本（Revised Version）
 
-> ## Abstract
+> #### Abstract
 >
 > This study tackles the NP-hard problem of dynamic coordination in ultra-large-scale remote sensing satellite constellations through **SRFS-Transformer**, an integrated algorithm–system–hardware architecture. We present: (1) a Transformer-based planning model utilizing spatiotemporal attention mechanisms to fuse multidimensional constraints and construct a differentiable task representation space; (2) a ROS2-based distributed flight system (SRFS) that achieves microsecond-level scheduling via DDS middleware and heterogeneous multi-core processing; and (3) a digital twin verification framework leveraging Basilisk simulations coupled with Unity3D visualization. Experimental results demonstrate a **23.7× speedup in policy generation** and **1.8 ms per-step inference latency** for a 100-satellite constellation. This work offers a scalable and practical solution for autonomous mega-constellation operations with both military and commercial applications.
 >
@@ -37,9 +37,9 @@
 
 ### 🔹润色后版本（Revised Version）
 
-## Introduction
+#### Introduction
 
-### 1.1 Strategic Context
+##### 1.1 Strategic Context
 
 As global demand for Earth observation expands exponentially, remote sensing satellite constellations have entered an era of ultra-large-scale deployment. Leading systems, such as the US-based Planet Labs’ “Flock” constellation, operate over 200 micro- and nanosatellites to achieve global daily revisit capabilities. Concurrently, China’s “Nuwa Constellation” has completed its first-phase deployment of 138 satellites, enabling real-time transmission of sub-meter resolution data. However, as constellation sizes exceed 100 satellites, traditional mission management systems confront fundamental technical bottlenecks. Being a classic NP-hard problem, the solution space for constellation planning grows exponentially with the number of satellites.
 
@@ -107,7 +107,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔹润色后版本（Revised Version）
+### 🔹润色后版本（Revised Version）（第 2 段）
 
 > **(1) Intelligent Algorithms**
 >
@@ -121,7 +121,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔍修改说明（Change Justification）
+### 🔍修改说明（Change Justification）（第 2 段）
 
 | 原句 | 修改后句 | 理由 |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔹润色后版本（Revised Version）
+### 🔹润色后版本（Revised Version）（第 3 段）
 
 > **(2) Onboard Systems**
 >
@@ -152,7 +152,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔍修改说明（Change Justification）
+### 🔍修改说明（Change Justification）（第 3 段）
 
 | 原句 | 修改后 | 修改理由 |
 | --- | --- | --- |
@@ -211,7 +211,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔹润色后版本（Revised Version）
+### 🔹润色后版本（Revised Version）（第 2 段）
 
 > ### (II) System Layer
 >
@@ -233,7 +233,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔍修改说明（Change Justifications）
+### 🔍修改说明（Change Justifications）（第 2 段）
 
 | 类型 | 原句/表达 | 修改后 | 理由 |
 | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔹润色后版本（Revised Version）
+### 🔹润色后版本（Revised Version）（第 3 段）
 
 > ### (III) Software Layer
 >
@@ -284,7 +284,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔍修改说明（Change Justifications）
+### 🔍修改说明（Change Justifications）（第 3 段）
 
 | 类型 | 原句/表达 | 修改后 | 理由 |
 | --- | --- | --- | --- |
@@ -346,7 +346,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔹润色后版本（Revised Version）
+### 🔹润色后版本（Revised Version）（第 2 段）
 
 > ### Experiment 2: Time-Step Deduction for Transformer
 >
@@ -366,7 +366,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ------
 
-### 🔍修改说明（Change Justifications）
+### 🔍修改说明（Change Justifications）（第 2 段）
 
 | 类型 | 原句/表达 | 修改后 | 理由 |
 | --- | --- | --- | --- |
@@ -384,7 +384,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ### 🔹润色后版本（Revised Version）
 
-> ## Conclusion
+> #### Conclusion
 >
 > This study introduces **SRFS-Transformer**, an integrated architecture designed to address the challenges of dynamic coordination and real-time responsiveness in ultra-large-scale remote sensing satellite constellations. By seamlessly integrating algorithm design, system software, and hardware implementation, SRFS-Transformer transforms traditional mission planning systems into a real-time, intelligent, and autonomous framework.
 >
@@ -420,11 +420,11 @@ Together, these achievements establish an “algorithm–system–hardware” in
 
 ### 🔹润色后版本（Revised Version）
 
-> ## Future Work
+> #### Future Work
 >
 > Building on the demonstrated capabilities of SRFS-Transformer, future work will focus on strategic expansion across both commercial and deep-space domains.
 >
-> ### 1. **Scalable Commercial Ecosystem**
+> ##### 1. **Scalable Commercial Ecosystem**
 >
 > Leveraging onboard deployment of lightweight Transformer models and real-time rolling optimization, the SRFS system is poised to support a variety of commercial applications:
 >
@@ -434,7 +434,7 @@ Together, these achievements establish an “algorithm–system–hardware” in
 >
 > These features position SRFS-Transformer as a core platform within a future “data subscription – algorithm service – industry collaboration” ecosystem, with plans to engage over 200 enterprise partners.
 >
-> ### 2. **Strategic and Lunar Deployment**
+> ##### 2. **Strategic and Lunar Deployment**
 >
 > The modular and adaptable design of SRFS-Transformer enables future applications in deep-space and lunar environments:
 >

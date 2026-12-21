@@ -7,13 +7,13 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [Operating-System-BUAA-2021](#operating-system-buaa-2021)
-  - [写在前面🖊](#%E5%86%99%E5%9C%A8%E5%89%8D%E9%9D%A2%F0%9F%96%8A)
-  - [任务列表✔](#%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8%E2%9C%94)
+  - [写在前面🖊](#%E5%86%99%E5%9C%A8%E5%89%8D%E9%9D%A2)
+  - [任务列表✔](#%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8)
   - [往届代码💩](#%E5%BE%80%E5%B1%8A%E4%BB%A3%E7%A0%81)
   - [代码解析和思考题🧠](#%E4%BB%A3%E7%A0%81%E8%A7%A3%E6%9E%90%E5%92%8C%E6%80%9D%E8%80%83%E9%A2%98)
   - [汁源入口😍](#%E6%B1%81%E6%BA%90%E5%85%A5%E5%8F%A3)
   - [参考资料📕](#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99)
-  - [致谢❤️](#%E8%87%B4%E8%B0%A2)
+  - [致谢](#%E8%87%B4%E8%B0%A2)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -215,6 +215,6 @@ login256学长的代码也不一定能完全适用于2020春的课程要求，�
 
 [Makefile的写法-bilibili-正月点灯笼](https://www.bilibili.com/video/BV1Mx411m7fm)
 
-## 致谢❤️
+## 致谢
 
 感谢所有为这门课提供资料、奉献精力的老师、助教、学长和大佬们！
