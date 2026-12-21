@@ -3,7 +3,7 @@
 大一秋,工科数学分析1,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,,,YES,YES,,,,-,-,-,-,-,-
 大一秋,工科高等代数,YES,YES,,YES,YES,YES,YES,YES,YES,YES,YES,YES,,,,,YES,,,,-,-,-,-,-,-
 大一秋,理科数学分析1,-,YES,YES,YES,YES,YES,YES,YES,YES,,YES,YES,YES,YES,,,YES,,,,-,-,-,-,-,-
-大一秋,理科高等代数1,YES,YES,YES,YES,YES,YES,YES,YES,,,,YES,,,,,,,,,-,-,-,-,-,-
+大一秋,理科高等代数1,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,,,,,,,,,-,-,-,-,-,-
 大一秋,解析几何,YES,YES,,,,,YES,YES,,,,,,,,,,,,,-,-,-,-,-,-
 大一春,人工智能导论,YES,YES,,,YES,YES,YES,,-,-,-,-,-,-,,,YES,,,,-,-,-,-,-,-
 大一春,基础物理学A1,YES,YES,,YES,YES,YES,YES,,YES,,YES,,,,,,YES,,,,-,-,-,-,-,-
@@ -12,9 +12,9 @@
 大一春,数据结构,YES,YES,,,YES,YES,YES,,YES,YES,YES,YES,,,,,YES,,,,-,-,-,-,-,-
 大一春,数理逻辑,YES,,,,YES,-,-,-,,,,-,-,-,,,,-,-,-,-,-,-,-,-,-
 大一春,理科数学分析2,-,YES,YES,YES,YES,YES,YES,,YES,,,,,,,,YES,,,,-,-,-,-,-,-
-大一春,理科高等代数2,-,YES,YES,YES,YES,YES,YES,,,,,,,,,,,,,,-,-,-,-,-,-
+大一春,理科高等代数2,-,YES,YES,YES,YES,YES,YES,,YES,,YES,YES,,,,,,,,,-,-,-,-,-,-
 大一春,电子设计基础训练,YES,-,,,,,-,-,-,-,-,-,-,-,,,YES,,-,-,,,YES,,-,-
-大一春,离散数学,YES,YES,,,YES,YES,YES,,YES,,YES,,,,,YES,YES,,,,-,-,-,-,-,-
+大一春,离散数学,YES,YES,,,YES,YES,YES,,YES,YES,YES,YES,,,,YES,YES,,,,-,-,-,-,-,-
 大一春,线性代数应用案例选讲,YES,,-,-,-,-,,,-,-,-,-,,,-,-,-,-,,,-,-,-,-,-,-
 大二秋,基础物理学A2,YES,YES,,,,YES,YES,YES,,YES,,YES,,,,,,YES,,,-,-,-,-,-,-
 大二秋,实验心理学,,,-,-,-,-,-,,-,-,-,-,-,,-,-,-,-,-,,-,-,-,-,-,-
@@ -23,7 +23,7 @@
 大二秋,智能框架基础训练,YES,,-,-,-,-,-,YES,-,-,-,-,-,-,-,-,-,-,-,YES,-,-,-,-,-,YES
 大二秋,概率论,YES,YES,,,,YES,,YES,,YES,YES,YES,YES,,,,,YES,YES,,-,-,-,-,-,-
 大二秋,理科数学分析3,-,YES,-,YES,YES,YES,YES,YES,-,,,,,,-,,,,,,-,-,-,-,-,-
-大二秋,认知基础,YES,-,YES,,,YES,YES,YES,,YES,,,,,,,,YES,YES,,-,-,-,-,-,-
+大二秋,认知基础,YES,-,YES,,,YES,YES,YES,,YES,,,,YES,,,,YES,YES,,-,-,-,-,-,-
 大二秋,认知基础（强基班）,YES,-,YES,,,YES,YES,YES,,YES,,,,,,,,,,,-,-,-,-,-,-
 大二秋,集合论与图论,YES,YES,,,,YES,YES,YES,,YES,,,,,,,,YES,YES,,-,-,-,-,-,-
 大二春,信号与系统,YES,YES,YES,,,YES,YES,,,YES,,,,,,YES,YES,YES,YES,,-,-,-,-,-,-
