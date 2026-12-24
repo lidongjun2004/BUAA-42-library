@@ -2,7 +2,7 @@
 
 - **课程性质**：`02-core`（核心专业课，2023–2024 级代码 `B410031017`；2025 级代码 `B410026001`，按就高原则归入核心专业课）
 - **参考开设学期**：大一春（全专业必修）
-- **模块构成**：`01-syllabus`（3 份）、`03-slides`（15 份）、`04-textbook`（2 份）、`05-homework`（16 份）、`07-references`（34 份）
+- **模块构成**：`01-syllabus`（3 份）、`03-slides`（15 份）、`04-textbook`（2 份）、`05-homework`（16 份）
 
 ## 课件目录索引（`03-slides/`）
 
@@ -21,7 +21,7 @@
 
 ## 大体积数据集与软件下载指引
 
-为满足单文件体积限制，以下外部安装包与公开数据集不在仓库直接存储，对应原始下载说明已从 `03-slides/` 迁入 `07-references/`：
+为满足单文件体积限制，以下外部安装包与公开数据集不在仓库直接存储，需要时从官方渠道下载：
 
-- **LFW 人脸数据集（week9 SVM 实验，约 233 MB）**：从官方地址下载 `lfw-funneled.tgz`，详细链接与国内下载慢参考见 `07-references/[人工智能导论]-[参考资料]-[week9_SVM-数据集与软件下载说明].md` 及网络慢参考文档。
-- **Neo4j Community 3.1.0（知识图谱实验）**：下载地址见 `07-references/[人工智能导论]-[参考资料]-[人工智能现代方法教材及neo4j安装包-数据集与软件下载说明].md`。
+- **LFW 人脸数据集（week9 SVM 实验，约 233 MB）**：从官方地址下载 `lfw-funneled.tgz`（<http://vis-www.cs.umass.edu/lfw/lfw-funneled.tgz>）并解压至工作目录 `lfw_funneled/`；国内下载缓慢可参考 <https://blog.csdn.net/qq_44644355/article/details/105571475/>。
+- **Neo4j Community 3.1.0（知识图谱实验）**：前往官方下载中心获取对应版本（<https://neo4j.com/download-center/#community>）。
