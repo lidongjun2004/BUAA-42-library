@@ -1,6 +1,6 @@
 // college 资料库的 markdownlint 配置
 // 规则本身维护在根目录 .markdownlint.jsonc；
-// 此处仅排除各课程 07-references/代码/ 下的上游开源或作业源码包 README，不魔改上游文档。
+// 全仓课程已清空参考资料目录；保留 **/代码/** 忽略规则以防上游源码包 README 误报。
 {
   "ignores": [
     "**/代码/**"
